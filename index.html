@@ -1,65 +1,57 @@
 <!doctype html>
 <html lang="en">
   <head>
-      <meta charset="UTF-8" />
-          <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-              <title>Mystery Gift Box</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mystery Gift Box</title>
 
-                  <!-- WhatsApp reads these to build the clickable preview card -->
-                      <meta property="og:title" content="You got a surprise gift" />
-                          <meta property="og:description" content="Tap the preview to open your gift." />
-                              <meta property="og:image" content="https://https://fun-two-ruddy.vercel.app?v2/gift-card.png" />
-                                  <meta property="og:type" content="website" />
+    <!-- WhatsApp reads these to build the clickable preview card -->
+    <meta property="og:title" content="You got a surprise gift" />
+    <meta property="og:description" content="Tap the preview to open your gift." />
+    <meta property="og:image" content="https://fun-two-ruddy.vercel.app/gift-card.png" />
+    <meta property="og:type" content="website" />
 
-                                      <style>
-                                            body {
-                                                    margin: 0;
-                                                            min-height: 100vh;
-                                                                    display: grid;
-                                                                            place-items: center;
-                                                                                    background: #0d0f14;
-                                                                                            color: #f5f7fa;
-                                                                                                    font-family: system-ui, sans-serif;
-                                                                                                          }
-                                                                                                                .card {
-                                                                                                                        width: min(92vw, 380px);
-                                                                                                                                padding: 24px;
-                                                                                                                                        border-radius: 20px;
-                                                                                                                                                background: #171b24;
-                                                                                                                                                        border: 1px solid rgba(255, 255, 255, 0.12);
-                                                                                                                                                                text-align: center;
-                                                                                                                                                                      }
-                                                                                                                                                                            .card img {
-                                                                                                                                                                                    width: 100%;
-                                                                                                                                                                                            border-radius: 14px;
-                                                                                                                                                                                                    display: block;
-                                                                                                                                                                                                            margin-bottom: 16px;
-                                                                                                                                                                                                                  }
-                                                                                                                                                                                                                        .btn {
-                                                                                                                                                                                                                                display: inline-block;
-                                                                                                                                                                                                                                        padding: 12px 20px;
-                                                                                                                                                                                                                                                border-radius: 12px;
-                                                                                                                                                                                                                                                        background: #f5b700;
-                                                                                                                                                                                                                                                                color: #141414;
-                                                                                                                                                                                                                                                                        font-weight: 700;
-                                                                                                                                                                                                                                                                                text-decoration: none;
-                                                                                                                                                                                                                                                                                      }
-                                                                                                                                                                                                                                                                                          </style>
-                                                                                                                                                                                                                                                                                            </head>
-                                                                                                                                                                                                                                                                                              <body>
-                                                                                                                                                                                                                                                                                                  <main class="card">
-                                                                                                                                                                                                                                                                                                        <img src="/gift-card.png" alt="Gift box tease" />
-                                                                                                                                                                                                                                                                                                              <h1>Surprise Delivery</h1>
-                                                                                                                                                                                                                                                                                                                    <p>Your friend sent a dog gift.</p>
-                                                                                                                                                                                                                                                                                                                          <a class="btn" href="https://example.com/dog-gift">Open Gift</a>
-                                                                                                                                                                                                                                                                                                                              </main>
-
-                                                                                                                                                                                                                                                                                                                                  <script>
-                                                                                                                                                                                                                                                                                                                                        // Optional delay so the prank card is visible before redirecting
-                                                                                                                                                                                                                                                                                                                                              setTimeout(() => {
-                                                                                                                                                                                                                                                                                                                                                      window.location.replace("https://example.com/dog-gift");
-                                                                                                                                                                                                                                                                                                                                                            }, 1200);
-                                                                                                                                                                                                                                                                                                                                                                </script>
-                                                                                                                                                                                                                                                                                                                                                                  </body>
-                                                                                                                                                                                                                                                                                                                                                                  </html>
-                                                                                                                                                                                                                                                                                                                                                                  
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #0d0f14;
+        color: #f5f7fa;
+        font-family: system-ui, sans-serif;
+      }
+      .card {
+        width: min(92vw, 380px);
+        padding: 24px;
+        border-radius: 20px;
+        background: #171b24;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        text-align: center;
+      }
+      .card img {
+        width: 100%;
+        border-radius: 14px;
+        display: block;
+        margin-bottom: 16px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 20px;
+        border-radius: 12px;
+        background: #f5b700;
+        color: #141414;
+        font-weight: 700;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <img src="/gift-card.png" alt="Gift box tease" />
+      <h1>Surprise Delivery</h1>
+      <p>Your friend sent a dog gift.</p>
+      <a class="btn" href="#">Open Gift</a>
+    </main>
+  </body>
+</html>
